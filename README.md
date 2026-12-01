@@ -12,3 +12,6 @@ Statický web (HTML + CSS, bez build kroku) pro Ing. Mgr. Simonu Svobodovou.
 - ceny služeb a balíčků (teď „Cena na dotaz“)
 - reference klientů (sekce je zatím vynechaná)
 - stránka se zásadami ochrany osobních údajů (formulář sbírá osobní údaje)
+
+## Odkaz
+https://nov-web.netlify.app/
